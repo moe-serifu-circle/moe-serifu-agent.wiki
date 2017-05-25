@@ -1,0 +1,1 @@
+This is a storage location for art assets related to the MSA project's mascot, Masa-chan.
