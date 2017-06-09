@@ -1,11 +1,10 @@
 This is a storage location for art assets related to the MSA project's mascot, Masa-chan.
 
 ## Character Reference
-No background:
 [[assets/mascot/character_ref.png]]
 
-White background:
-[[assets/mascot/character_ref_bg.png]]
+## Chibi (for use with logo)
+[[assets/mascot/chibi.png]]
 
 ***
 <p align="center">
